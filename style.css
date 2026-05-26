@@ -1,0 +1,449 @@
+/* Reset básico: remove margens e padding padrão e aplica box sizing universal */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    
+}
+
+/* Container centralizado para o conteúdo do cabeçalho */
+.header-inner-content {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Estilo da barra de navegação fixa no topo */
+.navbar {
+    background-color: #2c2c2c;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    box-shadow: 10px 0 10px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+}
+
+/* Layout flex para posicionar logo, menu e ícones */
+.navbar > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+/* Estilo da palavra 'BLUE' no logo */
+.logo {
+    color: #0084ff;
+}
+
+/* Estilo da palavra 'STORE' no logo */
+.logo span {
+    color: #fff;
+}
+
+/* Menu de navegação horizontal sem marcadores */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Container flex para os ícones do cabeçalho */
+.nav-icon-container {
+    display: flex;
+    cursor: pointer;
+}
+
+.menu-button{
+    display: none;
+}
+
+/* Define o tamanho dos ícones e mantém o cursor de clique */
+.nav-icon-container img {
+    width: 24px;
+    cursor: pointer;
+}
+
+/* Espaçamento entre os ícones do cabeçalho */
+.nav-icon-container img:first-child {
+    margin-right: 1rem;
+}
+
+/* Estilo dos itens de navegação */
+nav ul li {
+    color: #fff;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+nav ul li a{
+    color: inherit;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+header{
+    background-image: linear-gradient(#fff, #c7c7c7);
+}
+
+.header-bottom-side{
+    display: flex;
+    align-items: center;
+    justify-self:center;
+    padding: 1rem;
+}
+
+.header-bottom-sider-left{
+    height: 100%;
+    flex-basis: 50%;
+}
+ 
+.header-bottom-sider-left h2{
+    font-size: 3.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.header-bottom-sider-left p{
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+
+.header-bottom-side-right{
+    flex-basis: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-bottom-sider-right img{
+    width: 100%;
+}
+
+.hero-button{
+    background-color: #0084ff;
+    border: none;
+    cursor: pointer;
+    padding: 0.8rem 3.8rem;
+    border-radius: 9999px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.2rem;
+    transition: all 0.2s;
+}
+
+.hero-button:hover{
+    background-color: #246bb3;
+}
+
+
+@media (max-width: 800px) {
+   .logo{
+    font-size: 1.3rem;
+   }
+
+   .menu-button{
+    display: block;
+}
+
+   .header-bottom-side{
+    flex-direction: column;
+    text-align: center;
+    padding-top:4rem;
+   }
+
+   nav{
+    position: absolute;
+    background-color: #2c2c2c;
+    width: 100%;
+    top: 44px;
+    display: none;
+   }
+
+   .show-menu {
+    display: block;
+   }
+
+   nav ul{
+    flex-direction: column;  
+   }
+
+   nav ul li{
+    text-align: center;
+    padding: 0.8rem ;
+    font-size: 1rem;
+   }
+}   
+
+.cordofudo-container{
+    background-color: #2c2c2c;
+}
+
+.page-inner-content{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.cols{
+    display: grid;
+    padding: 4rem 1rem;
+}
+
+.cols-3{
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* Estilos para as imagens dos produtos no grid */
+.cols img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.cols-4{
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+} 
+
+.cols4{
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.cols>*{
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.cols>*:hover{
+    transform: translateY(-6px);
+}
+
+.section-titulo{
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2rem;
+} 
+
+.subtitle-underline{
+    width: 100px;
+    height: 5px;
+    background-color: #0084ff;
+    margin: 0.5rem auto 2rem auto;
+    border-radius: 9999px;
+}
+
+main{
+    background-color: #ebebeb;
+}
+
+.produto{
+    color: #2c2c2c;
+    margin-bottom: 1rem;
+    display:flex;
+    flex-direction: column;
+}
+
+
+.produto p{
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.rate{
+    color:#0084ff;
+    font-size: 1.3rem;
+}
+
+.produto-preco span{
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+
+.exclusivo-container{
+    color: #fff;
+    flex-direction: row-reverse;
+    padding: 4rem 1rem;
+}
+
+
+.exclusivo-container img{
+    max-width: 500px;
+}
+
+@media (max-width: 800px) {
+   .section-titulo{
+    font-size: 1.5rem;
+   }
+
+   .cols3{
+    grid-template-columns: repeat(1, 1fr);
+   }
+
+   .cols4{
+    grid-template-columns: repeat(2, 1fr);
+   }
+
+   .produto-game, .produto-preco, .rate{
+    text-align: center;
+    overflow: hidden;
+    font-size: 0.8rem;
+   }
+
+  .exclusivo-container{
+    flex-direction: column-reverse;
+
+   }
+
+   .exclusivo-container img{
+    margin-top: 4rem;
+   }
+
+}
+
+
+.testimonials{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 4rem 1rem;
+}
+
+.testimonial{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    max-width: 300px;
+    flex-basis:30%;
+    box-shadow: 0 0 15px #afafaf;
+    padding: 2rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 10px;
+
+}
+
+.testimonial:hover{
+    transform: translateY(-5px);
+   box-shadow: 0 0 20px #afafaf;
+}
+
+.testimonial p{
+    margin:5px 0;
+    text-align: center;
+}
+
+.testimonial p:first-child{
+    font-weight: bold;
+    font-size: 5rem;
+    color: #0084ff;
+    line-height: 2rem;
+    margin-top: 3rem;
+}
+
+.testimonial p:last-child{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+
+@media (max-width: 800px) {
+    .testimonials{
+        flex-direction: column;
+    }
+
+    .testimonial{
+       margin-bottom: 2rem;
+    }
+
+}
+
+.footer-content{
+    display: flex;
+    align-items: center;
+    color: #8f8f8f;
+    padding: 4rem 1rem;
+}
+
+.download-option{
+    margin: 1rem 0;  
+}
+
+.download-option p{
+    margin-bottom: 0.5rem;
+}
+
+.download-option>p:first-child{
+    font-weight: 600;
+    color: #fff;
+
+}
+
+
+.download-option>div{
+    display: flex;
+}
+
+.download-option>div img{
+    width: 150px;
+    margin-right: 1rem;
+    cursor: pointer;
+}
+
+.logo-footer{
+    text-align: center;
+}
+
+.links-footer h3{
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.links-footer ul{
+    list-style: none;
+}
+
+.links-footer ul li{
+    margin-bottom: 0.5rem;
+    cursor: pointer;
+}
+
+.copyright{
+    text-align: center;
+    padding: 2rem 0;
+    color: #fff;
+}
+
+@media (max-width: 800px) {
+    .footer-content{
+        display: inline;
+        font-size: 0.8rem;
+    }
+
+    .footer-content>div{
+        padding: 1rem;
+    }
+
+    .download-option p{
+        margin-bottom: 0.5rem;
+    }
+
+    .download-option>div{
+        display: inline;
+        margin-top: 1rem;
+    }
+
+    .download-option>div img{
+        width: 120px;
+    }
+
+    .copyright{
+        font-size: 0.8rem;
+    }
+}
